@@ -1,0 +1,17 @@
+
+body {
+  background-image: url('../images/biblioteca.jpeg'); 
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+
+body, h2, h3, h4 {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+button, .btn {
+  border-radius: 8px !important;
+  font-weight: 500;
+}
